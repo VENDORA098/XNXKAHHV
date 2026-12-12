@@ -1,7 +1,9 @@
 {
     "hack01": {
         "createdBy": "Owner",
-        "devices": [],
+        "devices": [
+            "DEV_cdf949e4"
+        ],
         "expires": "2026-12-13T20:26:44Z",
         "maxDevices": 999
     }
